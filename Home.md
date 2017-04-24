@@ -39,7 +39,17 @@ of Services,IntentServices which allow operations to run in the background as we
 
 
 # Design Methodology
-The primary & core methodology behind the constant design of this app from an end user standpoint was to keep it simple, minimalist and intuitive 
+The primary & core methodology behind the constant design of this app from an end user standpoint was to keep it simple, minimalist and intuitive. The whole app is concentrated on preforming one function so for a user I have tried to make it easy for them to operate with the need for a user manual.
+
+From a Coding & Developer view I have designed the code by naming the variables to make sense and clearly readable
+and the flow of the code and classes to be understandable and intuitive.
+
+# Features of the Implementation
+The App allows the end user to create a new location to be monitored for when the enter or it or leave the location.
+The user can name the location and pinpoint the point of the location on a map, where a circular perimeter (Geofence) will be then set around the selected location. the Location and name will be then saved, so that the app will remember and monitor it in the future. once the user presses the save button, the location will be added to a list of Active Locations on the main page. The can also Enable or Disable the Monitoring Service via the buttons at the bottom of the main page.
+
+
+
 
 
 
